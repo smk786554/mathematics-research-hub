@@ -1,0 +1,1109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mathematics--Hub | A platform for Mathematics Education and Research</title>
+  <meta name="description" content="A platform for Mathematics Education and Research. Explore Mathematics • Learn • Research • Innovate">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="logo.png">
+  
+  <style>
+    
+:root {
+  --primary: #0b1120;
+  --secondary: #151f33;
+  --gold: #d4af37;
+  --text: #f1f5f9;
+  --muted: #aab4c5;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--primary);
+  color: var(--text);
+  font-family: 'Segoe UI', Arial, sans-serif;
+  line-height: 1.7;
+}
+
+header {
+  background: #080e1b;
+  border-bottom: 1px solid rgba(212,175,55,.3);
+  padding: 18px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+header h1, .logo {
+  color: var(--gold);
+}
+
+nav a {
+  color: var(--text);
+  text-decoration: none;
+  margin-left: 18px;
+  transition: .3s;
+}
+
+nav a:hover {
+  color: var(--gold);
+}
+
+section {
+  padding: 70px 24px;
+}
+
+.container {
+  max-width: 1150px;
+  margin: auto;
+}
+
+h2 {
+  color: var(--gold);
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 25px;
+}
+
+p {
+  color: var(--muted);
+}
+
+#hero, .hero {
+  background: linear-gradient(135deg, #0b1120, #1c2942);
+  text-align: center;
+  padding: 110px 24px;
+}
+
+#hero h1, .hero h1 {
+  color: white;
+  font-size: clamp(32px, 5vw, 52px);
+  margin-bottom: 20px;
+}
+
+#hero p, .hero p {
+  max-width: 750px;
+  margin: auto;
+  font-size: 18px;
+}
+
+button, .btn {
+  background: var(--gold);
+  color: #0b1120;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+button:hover, .btn:hover {
+  background: #f0ce63;
+}
+
+#features, #research-papers {
+  background: var(--primary);
+}
+
+#features .card,
+.research-card,
+.project-card {
+  background: var(--secondary);
+  border: 1px solid rgba(212,175,55,.25);
+  border-radius: 12px;
+  padding: 28px;
+  margin: 18px 0;
+  box-shadow: 0 8px 25px rgba(0,0,0,.2);
+  transition: .3s;
+}
+
+.research-card:hover,
+.project-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--gold);
+}
+
+.research-card h3,
+.project-card h3 {
+  color: var(--gold);
+  margin: 15px 0;
+}
+
+.research-status {
+  display: inline-block;
+  background: rgba(212,175,55,.15);
+  color: var(--gold);
+  border: 1px solid var(--gold);
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+#about {
+  background: var(--secondary);
+}
+
+footer {
+  background: #080e1b;
+  color: var(--muted);
+  text-align: center;
+  padding: 30px 20px;
+}
+
+a {
+  transition: .3s;
+}
+
+@media (max-width: 768px) {
+  .nav-container {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  nav a {
+    margin: 0;
+  }
+
+  section {
+    padding: 50px 18px;
+  }
+
+  h2 {
+    font-size: 26px;
+  }
+
+  #hero, .hero {
+    padding: 75px 18px;
+  }
+
+  .research-card {
+    padding: 20px;
+  }
+}
+  
+/* ===== Mathematics--Hub Improvements ===== */
+
+/* Logo and Navbar */
+.logo-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+}
+
+.logo-link img {
+  width: 45px;
+  height: 45px;
+  object-fit: contain;
+}
+
+.logo-text {
+  color: #d4af37;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.logo-text span {
+  color: white;
+}
+
+nav ul {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  list-style: none;
+}
+
+nav a {
+  display: inline-block;
+}
+
+/* Hero Section */
+.hero-content {
+  max-width: 900px;
+  margin: auto;
+}
+
+.hero-logo {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  margin-bottom: 20px;
+}
+
+.hero h1 span {
+  color: #d4af37;
+}
+
+/* Buttons */
+.cta-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.btn-primary {
+  background: #d4af37;
+  color: #0b1120;
+}
+
+.btn-secondary {
+  background: transparent;
+  color: white;
+  border: 1px solid #d4af37;
+}
+
+.btn-secondary:hover {
+  background: #d4af37;
+  color: #0b1120;
+}
+
+/* Features Grid */
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 22px;
+  max-width: 1150px;
+  margin: 40px auto 0;
+}
+
+.feature-card {
+  background: #151f33;
+  border: 1px solid rgba(212,175,55,.25);
+  border-radius: 12px;
+  padding: 28px;
+  transition: .3s;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  border-color: #d4af37;
+}
+
+.feature-icon {
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.feature-card h3 {
+  color: #d4af37;
+  margin-bottom: 12px;
+}
+
+.feature-card p {
+  font-size: 15px;
+}
+
+/* Section Titles */
+.section-title {
+  text-align: center;
+  max-width: 800px;
+  margin: auto;
+}
+
+.section-title h2 {
+  margin-bottom: 15px;
+}
+
+/* Topics */
+.topics {
+  text-align: center;
+  background: #151f33;
+}
+
+.topic-tags {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  max-width: 1000px;
+  margin: 35px auto 0;
+}
+
+.tag {
+  background: #0b1120;
+  border: 1px solid #d4af37;
+  color: #f1f5f9;
+  padding: 10px 18px;
+  border-radius: 30px;
+  transition: .3s;
+}
+
+.tag:hover {
+  background: #d4af37;
+  color: #0b1120;
+}
+
+/* CTA */
+.cta-section {
+  text-align: center;
+  background: #0b1120;
+}
+
+.cta-section p {
+  max-width: 750px;
+  margin: auto;
+}
+
+/* Research Cards */
+.research-card h3 {
+  color: #d4af37;
+  margin: 15px 0;
+}
+
+.research-card p {
+  margin-bottom: 8px;
+}
+
+/* Footer */
+.footer-logo {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  margin-bottom: 12px;
+}
+
+footer a {
+  color: #d4af37;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px solid rgba(212,175,55,.2);
+}
+
+/* Mobile Improvements */
+@media (max-width: 768px) {
+  .logo-text {
+    font-size: 20px;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .hero-logo {
+    width: 75px;
+    height: 75px;
+  }
+
+  .feature-card {
+    padding: 22px;
+  }
+
+  .topic-tags {
+    gap: 10px;
+  }
+
+  .tag {
+    padding: 8px 14px;
+    font-size: 14px;
+  }
+}
+
+  /* Improved Navigation */
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    list-style: none;
+}
+
+nav ul li a {
+    color: var(--text);
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: var(--gold);
+}
+
+.nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}   
+
+/* Hero Section Improvement */
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h1 {
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    font-weight: 800;
+    margin-bottom: 20px;
+    color: var(--text);
+}
+
+.hero p {
+    max-width: 700px;
+    margin: 0 auto 30px;
+    font-size: 1.15rem;
+    line-height: 1.8;
+    color: var(--muted);
+}
+
+.hero-logo {
+    width: 110px;
+    height: 110px;
+    object-fit: contain;
+    margin-bottom: 25px;
+}
+
+.cta-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+
+
+    /* Features Cards - Modern Design */
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.feature-card {
+    background: var(--secondary);
+    padding: 30px 25px;
+    border: 1px solid rgba(212, 175, 55, 0.15);
+    border-radius: 15px;
+    text-align: center;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--gold);
+}
+
+.feature-icon {
+    font-size: 2.5rem;
+    margin-bottom: 18px;
+}
+
+.feature-card h3 {
+    color: var(--gold);
+    margin-bottom: 12px;
+    font-size: 1.25rem;
+}
+
+.feature-card p {
+    color: var(--muted);
+    line-height: 1.7;
+}/* Mathematics Topics Section */
+
+.topics {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.topic-tags {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.tag {
+    display: inline-block;
+    padding: 13px 22px;
+    background: var(--secondary);
+    color: var(--text);
+    border: 1px solid rgba(212, 175, 55, 0.25);
+    border-radius: 30px;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+}
+
+.tag:hover {
+    background: var(--gold);
+    color: var(--primary);
+    transform: translateY(-4px);
+    border-color: var(--gold);
+}
+
+
+
+
+
+
+
+    /* Research Papers Section */
+
+.research-card {
+    background: var(--secondary);
+    padding: 30px;
+    margin: 25px 0;
+    border-radius: 15px;
+    border: 1px solid rgba(212, 175, 55, 0.2);
+    transition: all 0.3s ease;
+}
+
+.research-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--gold);
+}
+
+.research-card h3 {
+    color: var(--gold);
+    font-size: 1.4rem;
+    margin-bottom: 15px;
+}
+
+.research-card p {
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+.research-status {
+    display: inline-block;
+    padding: 7px 14px;
+    margin-top: 15px;
+    background: rgba(212, 175, 55, 0.15);
+    color: var(--gold);
+    border-radius: 20px;
+    font-size: 0.85rem;
+}
+
+
+    /* Founder Profile Section */
+
+#about {
+    padding: 80px 20px;
+}
+
+.about-content {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 35px;
+    background: var(--secondary);
+    border: 1px solid rgba(212, 175, 55, 0.2);
+    border-radius: 18px;
+    text-align: center;
+}
+
+.about-content h2 {
+    color: var(--gold);
+    margin-bottom: 20px;
+}
+
+.about-content h3 {
+    color: var(--text);
+    margin-bottom: 10px;
+}
+
+.about-content p {
+    color: var(--muted);
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.about-content a {
+    color: var(--gold);
+    text-decoration: none;
+}
+
+.about-content a:hover {
+    text-decoration: underline;
+}
+
+
+    /* Professional Footer Design */
+
+footer {
+    background: var(--secondary);
+    padding: 50px 20px 20px;
+    margin-top: 60px;
+    border-top: 2px solid rgba(212, 175, 55, 0.3);
+    text-align: center;
+}
+
+footer p {
+    color: var(--muted);
+    line-height: 1.8;
+    margin: 10px 0;
+}
+
+footer a {
+    color: var(--gold);
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+footer a:hover {
+    color: var(--text);
+}
+
+.footer-logo {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    margin-bottom: 12px;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.1);
+    margin-top: 30px;
+    padding-top: 20px;
+    font-size: 0.9rem;
+}
+
+
+    /* Mobile Responsive Design */
+
+@media (max-width: 768px) {
+
+    .nav-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+        padding: 0;
+    }
+
+    .hero {
+        min-height: auto;
+        padding: 60px 15px;
+    }
+
+    .hero h1 {
+        font-size: 2.3rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .features {
+        grid-template-columns: 1fr;
+    }
+
+    .research-card,
+    .about-content {
+        padding: 22px;
+    }
+
+    .topic-tags {
+        gap: 10px;
+    }
+
+    .tag {
+        padding: 10px 16px;
+        font-size: 0.85rem;
+    }
+
+    footer {
+        padding: 35px 15px 20px;
+    }
+}
+
+
+    /* Contact Section */
+
+.contact-section {
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.contact-content {
+    max-width: 700px;
+    margin: 30px auto 0;
+    padding: 35px;
+    background: var(--secondary);
+    border: 1px solid rgba(212, 175, 55, 0.2);
+    border-radius: 15px;
+}
+
+.contact-content h3 {
+    color: var(--gold);
+    margin-bottom: 15px;
+}
+
+.contact-content p {
+    color: var(--muted);
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+    .contact-section {
+    display: block;
+    position: relative;
+    padding: 80px 20px;
+    text-align: center;
+    scroll-margin-top: 100px;
+}
+
+.contact-content {
+    position: relative;
+    z-index: 1;
+}
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="nav-container">
+      <a href="#" class="logo-link">
+        <img src="logo.png" alt="Mathematics Research Hub Logo">
+        <div class="logo-text">Mathematics<span>--</span>Hub</div>
+      </a>
+      <nav>
+        <ul>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#topics">Topics</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="https://github.com/smk786554/Mathematics--Hub" target="_blank">GitHub</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-content">
+      <img src="logo.png" alt="Mathematics Research Hub" class="hero-logo">
+      <h1>Mathematics<span>--</span>Hub</h1>
+      <p>A platform for Mathematics Education and Research</p>
+      <div class="cta-buttons">
+        <a href="#features" class="btn btn-primary">Explore Now</a>
+        <a href="https://github.com/smk786554/Mathematics--Hub" target="_blank" class="btn btn-secondary">View on GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main -->
+  <main>
+    <!-- Features -->
+    <section id="features">
+      <div class="section-title">
+        <h2>What We Offer</h2>
+        <p>Building a complete ecosystem for learning, teaching, and researching mathematics</p>
+      </div>
+
+      <div class="features">
+        <div class="feature-card">
+          <div class="feature-icon">📚</div>
+          <h3>Structured Learning</h3>
+          <p>Clear pathways from foundational concepts to advanced topics. Calculus, Linear Algebra, Differential Equations, and more.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">🔬</div>
+          <h3>Research Focus</h3>
+          <p>Resources and tools designed for both students and researchers who want to go deeper into mathematical theory.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">💡</div>
+          <h3>Interactive Content</h3>
+          <p>Visual explanations, worked examples, and problem-solving approaches that make abstract ideas concrete.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">🌐</div>
+          <h3>Open Knowledge</h3>
+          <p>Open-source and community-driven. Contribute, share, and grow the platform together.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Topics -->
+    <section class="topics" id="topics">
+      <h2>Core Topics</h2>
+      <p>Explore the mathematical landscape</p>
+      <div class="topic-tags">
+        <span class="tag">Calculus</span>
+        <span class="tag">Linear Algebra</span>
+        <span class="tag">Differential Equations</span>
+        <span class="tag">Numerical Methods</span>
+        <span class="tag">Real Analysis</span>
+        <span class="tag">Abstract Algebra</span>
+        <span class="tag">Probability & Statistics</span>
+        <span class="tag">Discrete Mathematics</span>
+        <span class="tag">Number Theory</span>
+        <span class="tag">Mathematical Modelling</span>
+      </div>
+    </section>
+
+    <!-- About / CTA -->
+    <section class="cta-section" id="journey">
+      <h2>Join the Journey</h2>
+      <p>
+        Mathematics--Hub is being built as a home for anyone passionate about mathematics — 
+        whether you're a student, educator, or researcher. 
+        The platform is just getting started.
+      </p>
+      <div class="cta-buttons">
+        <a href="https://github.com/smk786554/Mathematics--Hub" target="_blank" class="btn btn-primary">
+          Star on GitHub ★
+        </a>
+      </div>
+    </section>
+    <section id="research-papers" class="research-section">
+  <div class="container">
+    <h2>Research Papers</h2>
+    <p>Explore research and ongoing projects in Applied Mathematics.</p>
+
+    <div class="research-card">
+      <span class="research-status">In Progress</span>
+      <h3>Climate Change Analysis in Gilgit-Baltistan</h3>
+      <p><strong>Research Area:</strong> Applied Mathematics</p>
+      <p><strong>Data:</strong> Monthly Temperature (1981–2025)</p>
+      <p><strong>Author:</strong> Muhammad Sohail</p>
+      <p>
+        This research focuses on analyzing monthly temperature
+        trends in Gilgit-Baltistan using mathematical and
+        statistical methods.
+      </p>
+    </div>
+  </div>
+</section>
+    
+  </main>
+
+  
+<!-- Research Papers Section -->
+<section id="research" class="section">
+  <div class="container">
+    <h2>Research Papers</h2>
+    <p>Explore research in Applied Mathematics and Computational Science.</p>
+
+    <div class="research-card">
+      <h3>Climate Change Analysis in Gilgit-Baltistan</h3>
+      <p>
+        A research project focusing on monthly temperature trends
+        in Gilgit-Baltistan from 1981 to 2025.
+      </p>
+      <p><strong>Field:</strong> Applied Mathematics</p>
+      <p><strong>Status:</strong> Research in Progress</p>
+    </div>
+
+    <div class="research-card">
+      <h3>Future Research Papers</h3>
+      <p>More mathematical research articles will be published here.</p>
+    </div>
+  </div>
+</section>
+  
+<!-- Author Profile Section -->
+<section id="about" class="section">
+  <div class="container">
+    <h2>About the Founder</h2>
+
+    <div class="research-card">
+      <h3>Muhammad Sohail Sermiki</h3>
+
+      <p><strong>BS Mathematics Student</strong></p>
+      <p>Government College University Faisalabad</p>
+
+      <p>
+        Research Interests: Applied Mathematics,
+        Climate Change Modelling, and Computational Mathematics.
+      </p>
+
+      <p>
+        Founder of Mathematics--Hub, a platform dedicated
+        to Mathematics Education and Research.
+      </p>
+
+      <a href="https://www.linkedin.com/" target="_blank">
+        LinkedIn Profile
+      </a>
+    </div>
+  </div>
+</section>
+
+  
+<!-- Research Projects Section -->
+<section id="projects" class="section">
+  <div class="container">
+    <h2>Research Projects</h2>
+    <p>Applied Mathematics and Computational Research</p>
+
+    <div class="research-card">
+      <h3>Climate Change Analysis in Gilgit-Baltistan</h3>
+
+      <p><strong>Research Area:</strong> Applied Mathematics</p>
+      <p><strong>Region:</strong> Gilgit-Baltistan, Pakistan</p>
+      <p><strong>Study Period:</strong> 1981–2025</p>
+      <p><strong>Data:</strong> Monthly Temperature Data</p>
+      <p><strong>Status:</strong> Research in Progress</p>
+
+      <p>
+        This project aims to analyze long-term monthly
+        temperature trends in Gilgit-Baltistan using
+        mathematical and statistical methods.
+      </p>
+    </div>
+  </div>
+</section>
+  
+<!-- Mathematics Learning Resources -->
+<section id="resources" class="section">
+  <div class="container">
+    <h2>Mathematics Learning Resources</h2>
+    <p>Explore important subjects in Mathematics.</p>
+
+    <div class="research-card">
+      <h3>Calculus</h3>
+      <p>Limits, continuity, differentiation and integration.</p>
+    </div>
+
+    <div class="research-card">
+      <h3>Differential Equations</h3>
+      <p>Ordinary and partial differential equations.</p>
+    </div>
+
+    <div class="research-card">
+      <h3>Linear Algebra</h3>
+      <p>Matrices, vector spaces and eigenvalues.</p>
+    </div>
+
+    <div class="research-card">
+      <h3>Numerical Methods</h3>
+      <p>Numerical solutions and computational techniques.</p>
+    </div>
+
+    <div class="research-card">
+      <h3>Applied Mathematics</h3>
+      <p>Mathematical modelling and real-world applications.</p>
+    </div>
+  </div>
+</section>
+  
+<!-- Computational Mathematics Section -->
+<section id="computational" class="section">
+  <div class="container">
+    <h2>Computational Mathematics</h2>
+    <p>Using programming and computation to solve mathematical problems.</p>
+
+    <div class="research-card">
+      <h3>Python for Mathematics</h3>
+      <p>Using Python for mathematical calculations and problem solving.</p>
+    </div>
+
+    <div class="research-card">
+      <h3>MATLAB Applications</h3>
+      <p>Numerical computation and mathematical simulations.</p>
+    </div>
+
+    <div class="research-card">
+      <h3>Data Analysis</h3>
+      <p>Analyzing datasets using statistical and computational methods.</p>
+    </div>
+
+    <div class="research-card">
+      <h3>Mathematical Modelling</h3>
+      <p>Developing mathematical models for real-world problems.</p>
+    </div>
+
+    <div class="research-card">
+      <h3>Climate Change Prediction</h3>
+      <p>Exploring temperature trends and climate modelling in Gilgit-Baltistan.</p>
+    </div>
+  </div>
+</section>
+  
+<!-- Contact Section -->
+<section id="contact" class="contact-section">
+    <h2 class="section-title">Contact Us</h2>
+
+    <div class="contact-content">
+        <h3>Mathematics--Hub</h3>
+
+        <p>
+            Have questions about mathematics, research,
+            or educational resources? Feel free to contact us.
+        </p>
+
+      <a href="https://github.com/smk786554/Mathematics--Hub"
+   target="_blank"
+   rel="noopener noreferrer"
+   class="btn btn-primary">
+    Visit Our GitHub
+</a>
+    </div>
+</section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <img src="logo.png" alt="Logo" class="footer-logo">
+      <p><strong>Mathematics--Hub</strong></p>
+      <p>A platform for Mathematics Education and Research</p>
+      <p style="margin-top: 0.75rem;">
+        <a href="https://github.com/smk786554/Mathematics--Hub" target="_blank">GitHub Repository</a>
+      </p>
+      <div class="footer-bottom">
+        © 2026 Mathematics--Hub · Built with ❤️ for the math community
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
